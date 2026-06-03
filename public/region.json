@@ -1,0 +1,210 @@
+{
+  "channels": [
+    {
+      "id": "gouvernent",
+      "name": "Андрей Воробьев | губернатор Подмосковья",
+      "description": "Официальный канал губернатора Подмосковья.",
+      "icon": "vorobiev.webp",
+      "type": "chatbot",
+      "owner": "Правительство Московской области",
+      "link": "https://max.ru/vorobiev",
+      "tags": ["губернатор", "новости", "власть"]
+    },
+    {
+      "id": "regionsru",
+      "name": "REGIONS.RU | Новости Подмосковья",
+      "description": "ГАУ МО Цифровые медиа",
+      "icon": "regions.webp",
+      "type": "chatbot",
+      "owner": "ГАУ МО Цифровые медиа",
+      "link": "https://max.ru/regions",
+      "tags": ["губернатор", "новости", "власть"]
+    },
+    {
+      "id": "radio1",
+      "name": "Радио 1",
+      "description": "ГАУ МО Цифровые медиа",
+      "icon": "radio1.webp",
+      "type": "chatbot",
+      "owner": "ГАУ МО Цифровые медиа",
+      "link": "https://max.ru/Radio1",
+      "tags": ["губернатор", "новости", "власть"]
+    },
+    {
+      "id": "360news",
+      "name": "360 Новости",
+      "description": "АО Телеканал 360",
+      "icon": "tv360.webp",
+      "type": "chatbot",
+      "owner": "АО Телеканал 360",
+      "link": "https://max.ru/tv360",
+      "tags": ["губернатор", "новости", "власть"]
+    },
+    {
+      "id": "riamo",
+      "name": "РИАМО",
+      "description": "ГАУ МО Контент-центр",
+      "icon": "riamo.webp",
+      "type": "chatbot",
+      "owner": "ГАУ МО Контент-центр",
+      "link": "https://max.ru/riamo",
+      "tags": ["губернатор", "новости", "власть"]
+    }
+  ],
+  "categories": [
+    {
+      "id": "health",
+      "name": "Здравоохранение",
+      "icon": "health.png",
+      "show_on_main": true
+    },
+    {
+      "id": "home",
+      "name": "Дом и ЖКХ",
+      "icon": "home.png",
+      "show_on_main": true
+    },
+    {
+      "id": "culture",
+      "name": "Культура",
+      "icon": "culture.png",
+      "show_on_main": true
+    },
+    {
+      "id": "social",
+      "name": "Социальная сфера",
+      "icon": "social.png",
+      "show_on_main": true
+    },
+    {
+      "id": "pets",
+      "name": "Питомцы",
+      "icon": "any.png"
+    }
+  ],
+  "services": [
+    {
+      "id": "test-mfc-mo",
+      "name": "МФЦ МО",
+      "description": "МФЦ (МФЦ Московской области): консультирует по статусу заявлений, записи в офисы и выдаче документов.",
+      "icon": "mfc.webp",
+      "type": "channel",
+      "owner": "Министерство здравоохранения Калужской области",
+      "link": "https://max.ru/mfc_mosobl_max_bot",
+      "tags": ["врач", "поликлиника", "запись"],
+      "category_ids": ["social"],
+      "popular": true
+    },
+    {
+      "id": "test-denis",
+      "name": "Цифровой помощник Денис",
+      "description": "Популярный цифровой помощник Минздрава МО для записи к врачам, вызова специалиста на дом и проверки симптомов.",
+      "icon": "denis.webp",
+      "type": "channel",
+      "owner": "Министерство здравоохранения Калужской области",
+      "link": "https://max.ru/eregistratura_mo_bot",
+      "tags": ["врач", "поликлиника", "запись"],
+      "category_ids": ["health"],
+      "popular": true
+    },
+    {
+      "id": "test-plan-mo",
+      "name": "Плановые отключения МО",
+      "description": "Плановые отключения МО: бот оперативно информирует жителей о графиках отключения горячей воды и плановом ремонте инженерных систем.",
+      "icon": "plan-mo.webp",
+      "type": "channel",
+      "owner": "Министерство здравоохранения Калужской области",
+      "link": "https://max.ru/otklyucheniya_mo_bot",
+      "tags": ["врач", "поликлиника", "запись"],
+      "category_ids": ["home"],
+      "popular": true
+    },
+    {
+      "id": "test-business",
+      "name": "Предприниматель МО",
+      "description": "Бот Мининвеста, предоставляющий бизнесу информацию о льготах, субсидиях и мерах господдержки.",
+      "icon": "business.webp",
+      "type": "channel",
+      "owner": "Министерство здравоохранения Калужской области",
+      "link": "https://max.ru/business_50_mo_bot",
+      "tags": ["врач", "поликлиника", "запись"],
+      "category_ids": ["social"],
+      "popular": true
+    },
+    {
+      "id": "test-infomobil",
+      "name": "Мы рядом",
+      "description": "Бот поддержки, созданный изначально для ответов на вопросы о мобилизации и социальной помощи семьям.",
+      "icon": "infomobil.webp",
+      "type": "channel",
+      "owner": "Министерство здравоохранения Калужской области",
+      "link": "https://max.ru/mo_infomobil_bot",
+      "tags": ["врач", "поликлиника", "запись"],
+      "category_ids": ["social"],
+      "popular": true
+    },
+    {
+      "id": "test-dolgoletie",
+      "name": "Активное долголетие",
+      "description": "Чат-бот «Активное долголетие МО»: ориентирован на медицинские, спортивные и досуговые программы для пожилых граждан.",
+      "icon": "dolgoletie.webp",
+      "type": "channel",
+      "owner": "Министерство здравоохранения Калужской области",
+      "link": "https://max.ru/activnoe_dolgoletie_mo_bot",
+      "tags": ["врач", "поликлиника", "запись"],
+      "category_ids": ["health"],
+      "popular": true
+    },
+    {
+      "id": "test-dk",
+      "name": "Дома культуры",
+      "description": "Дома культуры Подмосковья, Велком, Парки, Кино",
+      "icon": "dk.webp",
+      "type": "channel",
+      "owner": "Министерство здравоохранения Калужской области",
+      "link": "https://max.ru/dk_mosreg_bot",
+      "tags": ["врач", "поликлиника", "запись"],
+      "category_ids": ["culture"],
+      "popular": true
+    },
+    {
+      "id": "test-findpets",
+      "name": "Поиск питомцев",
+      "description": "ИИ-помощник для поиска потерявшихся домашних животных на территории региона.",
+      "icon": "pets.webp",
+      "type": "channel",
+      "owner": "Министерство здравоохранения Калужской области",
+      "link": "https://max.ru/findpets_rpgu_mo_bot",
+      "tags": ["врач", "поликлиника", "запись"],
+      "category_ids": ["pets"],
+      "popular": true
+    }
+  ],
+  "support": {
+    "chatbot": {
+      "name": "Чат-бот поддержки",
+      "description": "Автоматическое решение вопросов круглосуточно",
+      "link": "https://max.ru/bot/support_kaluga"
+    },
+    "operator": {
+      "name": "Чат с оператором",
+      "description": "Задайте вопрос и получите ответ в течение 24 часов",
+      "link": "https://max.ru/chat/operator_kaluga"
+    },
+    "techSupport": {
+      "name": "Форма обращения",
+      "description": "Отправьте свой вопрос в поддержку",
+      "link": "https://max.ru/chat/tech_support_kaluga"
+    }
+  },
+  "analytics": {
+    "mytracker": {
+      "enabled": true,
+      "trackerId": "3755075"
+    },
+    "yandexMetrika": {
+      "enabled": true,
+      "counterId": "85500886"
+    }
+  }
+}
