@@ -1,10 +1,10 @@
-import * as React from 'react';
+import * as React from "react";
 
-import { TServiceItem } from 'types/config';
+import { TServiceItem } from "types/config";
 
-import { ServiceCard } from './ServiceCard';
-import s from './ServiceList.module.scss';
-import { ServiceListEmpty } from './ServiceListEmpty';
+import { ServiceCard } from "./ServiceCard";
+import s from "./ServiceList.module.scss";
+import { ServiceListEmpty } from "./ServiceListEmpty";
 
 type TProps = {
   services: TServiceItem[];
@@ -15,8 +15,6 @@ const ServiceList: React.FC<TProps> = ({ services, onServiceClick }) => {
   if (services.length === 0) {
     return <ServiceListEmpty />;
   }
-
-  console.log(services)
 
   return (
     <div className={s.root}>

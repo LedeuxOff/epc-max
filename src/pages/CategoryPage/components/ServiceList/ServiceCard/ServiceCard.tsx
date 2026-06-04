@@ -1,11 +1,11 @@
-import * as React from 'react';
+import * as React from "react";
 
-import { Avatar, Typography, CellAction } from 'components/common';
-import { resolveServiceItemIconUrl } from 'config/regionConfig';
-import { TServiceItem } from 'types/config';
-import { districtsConfig } from 'config/regionConfig';
+import { Avatar, Typography, CellAction } from "components/common";
+import { resolveServiceItemIconUrl } from "config/regionConfig";
+import { TServiceItem } from "types/config";
+import { districtsConfig } from "config/regionConfig";
 
-import s from './ServiceCard.module.scss';
+import s from "./ServiceCard.module.scss";
 
 type TProps = {
   service: TServiceItem;
@@ -16,8 +16,6 @@ const { districts } = districtsConfig;
 
 const ServiceCard: React.FC<TProps> = ({ service, onClick }) => {
   const iconUrl = resolveServiceItemIconUrl(service);
-
-  console.log(iconUrl)
 
   const handleClick = React.useCallback(() => {
     onClick(service.id);
@@ -49,7 +47,12 @@ const ServiceCard: React.FC<TProps> = ({ service, onClick }) => {
         <Typography tag="headline" size="small" weight="strong">
           {service.name}
         </Typography>
-        <Typography tag="title" size="small" color="secondary" className={s.root__description}>
+        <Typography
+          tag="title"
+          size="small"
+          color="secondary"
+          className={s.root__description}
+        >
           {service.description}
         </Typography>
         <Typography tag="title" size="small" className={s.root__district}>

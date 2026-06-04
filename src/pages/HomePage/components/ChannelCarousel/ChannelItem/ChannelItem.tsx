@@ -1,10 +1,10 @@
-import * as React from 'react';
+import * as React from "react";
 
-import { Avatar, Typography } from 'components/common';
-import { resolveIconUrl } from 'config/regionConfig';
-import { TChannel } from 'types/config';
+import { Avatar, Typography } from "components/common";
+import { resolveIconUrl } from "config/regionConfig";
+import { TChannel } from "types/config";
 
-import s from './ChannelItem.module.scss';
+import s from "./ChannelItem.module.scss";
 
 type TProps = {
   channel: TChannel;
@@ -12,9 +12,7 @@ type TProps = {
 };
 
 const ChannelItem: React.FC<TProps> = ({ channel, onClick }) => {
-  const iconUrl = resolveIconUrl(channel.icon, 'channels');
-
-  console.log(iconUrl)
+  const iconUrl = resolveIconUrl(channel.icon, "channels");
 
   const handleClick = React.useCallback(() => {
     onClick(channel.id);

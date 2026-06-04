@@ -49,6 +49,56 @@
       "owner": "ГАУ МО Контент-центр",
       "link": "https://max.ru/riamo",
       "tags": ["губернатор", "новости", "власть"]
+    },
+    {
+      "id": "balashiha-meetings",
+      "name": "Балашиха. Встречи Администрации",
+      "description": "Балашиха. Встречи Администрации",
+      "icon": "",
+      "type": "chatbot",
+      "owner": "Администрация г.о. Балашиха",
+      "link": "https://max.ru/join/IJ7yH-lG8od_HzpauT0vK2npdihZPfkThU6Dg-hkKWo",
+      "tags": ["губернатор", "новости", "власть"]
+    },
+    {
+      "id": "balashiha-blago",
+      "name": "Благоустройство Балашихи",
+      "description": "Благоустройство Балашихи",
+      "icon": "",
+      "type": "chatbot",
+      "owner": "Администрация г.о. Балашиха",
+      "link": "https://max.ru/join/vQFyqeKFrBEHP-C3dFpPkMKwArDI1YaeOycu5382gFw",
+      "tags": ["губернатор", "новости", "власть"]
+    },
+    {
+      "id": "sergey-yurov",
+      "name": "Сергей Юров",
+      "description": "Глава городского округа Балашиха",
+      "icon": "sergey-yurov.webp",
+      "type": "chatbot",
+      "owner": "Администрация г.о. Балашиха",
+      "link": "https://max.ru/yurovsg",
+      "tags": ["губернатор", "новости", "власть"]
+    },
+    {
+      "id": "gorod-balashiha",
+      "name": "Город Балашиха",
+      "description": "Главный информационный портал о событиях в Балашихе",
+      "icon": "gorod-balashiha.webp",
+      "type": "chatbot",
+      "owner": "Администрация г.о. Балашиха",
+      "link": "https://max.ru/gorod_balashiha",
+      "tags": ["губернатор", "новости", "власть"]
+    },
+    {
+      "id": "big-balashiha",
+      "name": "Большая Балашиха",
+      "description": "",
+      "icon": "",
+      "type": "chatbot",
+      "owner": "Администрация г.о. Балашиха",
+      "link": "https://max.ru/gorod_balashiha",
+      "tags": ["губернатор", "новости", "власть"]
     }
   ],
   "categories": [
@@ -56,6 +106,30 @@
       "id": "health",
       "name": "Здравоохранение",
       "icon": "health.png",
+      "show_on_main": true
+    },
+    {
+      "id": "gosuslugi",
+      "name": "Госуслуги",
+      "icon": "gosuslugi.png",
+      "show_on_main": true
+    },
+    {
+      "id": "sport",
+      "name": "Спорт и досуг",
+      "icon": "sport.png",
+      "show_on_main": true
+    },
+    {
+      "id": "transport",
+      "name": "Транспорт",
+      "icon": "transport.png",
+      "show_on_main": true
+    },
+    {
+      "id": "study",
+      "name": "Образование",
+      "icon": "study.png",
       "show_on_main": true
     },
     {
@@ -178,23 +252,97 @@
       "tags": ["врач", "поликлиника", "запись"],
       "category_ids": ["pets"],
       "popular": true
+    },
+    {
+      "id": "parki-mosreg",
+      "name": "Парки МО",
+      "description": "Парки Подмосковья",
+      "icon": "parki.jpg",
+      "type": "site",
+      "owner": "Правительство Московской области",
+      "link": "https://parki.mosreg.ru/",
+      "tags": ["парки"],
+      "category_ids": ["sport"],
+      "popular": true
+    },
+    {
+      "id": "welcome-mosreg",
+      "name": "Путеводитель по Подмосковью",
+      "description": "Все достопримечательности Московской области, туристические маршруты, анонсы мероприятий, новости туризма...",
+      "icon": "welcome.jpg",
+      "type": "site",
+      "owner": "Правительство Московской области",
+      "link": "https://welcome.mosreg.ru/",
+      "tags": ["путеводитель"],
+      "category_ids": ["sport"],
+      "popular": true
+    },
+    {
+      "id": "biblio-mosreg",
+      "name": "Библиотеки Подмосковья",
+      "description": "Миллионы книг и тысячи событий для интеллектуального досуга, творчества, общения и саморазвития",
+      "icon": "biblio.jpg",
+      "type": "site",
+      "owner": "Правительство Московской области",
+      "link": "https://biblio.mosreg.ru/",
+      "tags": ["библиотеки"],
+      "category_ids": ["culture"],
+      "popular": true
+    },
+    {
+      "id": "kinomo-mosreg",
+      "name": "Киноплатформа Подмосковья",
+      "description": "Ваш партнёр для съёмок в Подмосковье. Единая платформа для поиска локаций, онлайн-согласования и организации кинопроизводства.",
+      "icon": "kinomo.jpg",
+      "type": "site",
+      "owner": "Правительство Московской области",
+      "link": "https://kinomo.mosreg.ru/",
+      "tags": ["кино"],
+      "category_ids": ["culture"],
+      "popular": true
+    },
+    {
+      "id": "gosuslugi-mosreg",
+      "name": "Госуслуги Московской области",
+      "description": "Более 350 госуслуг и сервисов, актуальная информация и электронная запись в учреждения...",
+      "icon": "colledge.png",
+      "type": "site",
+      "owner": "Правительство Московской области",
+      "link": "https://uslugi.mosreg.ru/",
+      "tags": ["госуслуги"],
+      "category_ids": ["gosuslugi"],
+      "popular": true
+    },
+    {
+      "id": "veterinar-mosreg",
+      "name": "Запись к ветеринару",
+      "description": "Поставить домашнего любимца на учет и записать его к ветеринару",
+      "icon": "colledge.png",
+      "type": "site",
+      "owner": "Правительство Московской области",
+      "link": "https://uslugi.mosreg.ru/",
+      "tags": ["ветеринар"],
+      "category_ids": ["pets"],
+      "popular": true
+    },
+    {
+      "id": "colledge-mosreg",
+      "name": "Школьный портал Московской области",
+      "description": "Школьный портал Московской области",
+      "icon": "colledge.png",
+      "type": "site",
+      "owner": "Правительство Московской области",
+      "link": "https://login.school.mosreg.ru/esialogin/?ReturnUrl=https%3A%2F%2Fschool.mosreg.ru?is-mobile-app=true",
+      "tags": ["кино"],
+      "category_ids": ["study"],
+      "popular": true
     }
   ],
   "support": {
-    "chatbot": {
-      "name": "Чат-бот поддержки",
-      "description": "Автоматическое решение вопросов круглосуточно",
-      "link": "https://max.ru/bot/support_kaluga"
-    },
-    "operator": {
-      "name": "Чат с оператором",
-      "description": "Задайте вопрос и получите ответ в течение 24 часов",
-      "link": "https://max.ru/chat/operator_kaluga"
-    },
     "techSupport": {
-      "name": "Форма обращения",
-      "description": "Отправьте свой вопрос в поддержку",
-      "link": "https://max.ru/chat/tech_support_kaluga"
+      "name": "Форма обратной связи",
+      "description": "Решаем вместе",
+      "link": "https://vmeste.mosreg.ru/"
     }
   },
   "analytics": {

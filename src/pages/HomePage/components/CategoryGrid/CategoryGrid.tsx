@@ -1,12 +1,12 @@
-import cx from 'clsx';
-import * as React from 'react';
+import cx from "clsx";
+import * as React from "react";
 
-import { TCategory } from 'types/config';
+import { TCategory } from "types/config";
 
-import { AllServicesGridTile } from './AllServicesGridTile';
-import { CategoryCard } from './CategoryCard';
-import s from './CategoryGrid.module.scss';
-import { getGridMod } from './utils';
+import { AllServicesGridTile } from "./AllServicesGridTile";
+import { CategoryCard } from "./CategoryCard";
+import s from "./CategoryGrid.module.scss";
+import { getGridMod } from "./utils";
 
 type TProps = {
   categories: TCategory[];
@@ -14,13 +14,19 @@ type TProps = {
   onAllServicesClick?: () => void;
 };
 
-const CategoryGrid: React.FC<TProps> = ({ categories, onCategoryClick, onAllServicesClick }) => {
-  const visible = categories.slice(0, 5);
+const CategoryGrid: React.FC<TProps> = ({
+  categories,
+  onCategoryClick,
+  onAllServicesClick,
+}) => {
+  const visible = categories;
   const hasAll = Boolean(onAllServicesClick);
 
   if (visible.length === 0 && !hasAll) {
     return null;
   }
+
+  console.log(categories);
 
   const mod = visible.length > 0 ? getGridMod(visible.length) : null;
   const is5WithAll = hasAll && visible.length === 5;
@@ -32,13 +38,19 @@ const CategoryGrid: React.FC<TProps> = ({ categories, onCategoryClick, onAllServ
           s.root__grid,
           mod && s[`root__grid_${mod}`],
           hasAll && s.root__grid_hasAll,
-          is5WithAll && s.root__grid_withAllServices
+          is5WithAll && s.root__grid_withAllServices,
         )}
       >
         {visible.map((category) => (
-          <CategoryCard key={category.id} category={category} onClick={onCategoryClick} />
+          <CategoryCard
+            key={category.id}
+            category={category}
+            onClick={onCategoryClick}
+          />
         ))}
-        {onAllServicesClick ? <AllServicesGridTile onClick={onAllServicesClick} /> : null}
+        {onAllServicesClick ? (
+          <AllServicesGridTile onClick={onAllServicesClick} />
+        ) : null}
       </div>
     </div>
   );
